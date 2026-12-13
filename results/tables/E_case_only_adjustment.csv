@@ -1,0 +1,6 @@
+scenario,b0,c,n_cases_per_rep,unadjusted,noisy_baseline,true_baseline
+A: no severity effect of G; other causes reach outcome only through baseline,0.0,0.0,150279,-0.034,-0.005,0.002
+B: G raises baseline severity (b0 = 0.2),0.2,0.0,149442,0.102,0.021,0.0
+C: no severity effect; other causes also act directly on outcome (c = 0.3),0.0,0.3,149866,-0.086,-0.057,-0.049
+D: b0 = 0.2 and c = 0.3,0.2,0.3,149614,0.05,-0.033,-0.053
+E: b0 = 0.2 and c = 0.6,0.2,0.6,149561,0.002,-0.082,-0.104

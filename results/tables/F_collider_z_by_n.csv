@@ -1,0 +1,5 @@
+case,a,induced_sd_severity,z_PATJ discovery_1225,z_PATJ joint_2482,z_GENISIS_5876,z_GISCOME_6165,z_STROMICS_6255,z_hypothetical_20000,z_hypothetical_100000,cases_for_p_5e-8
+typical locus,0.02,-0.005,0.17,0.25,0.38,0.39,0.39,0.7,1.57,1212000
+"polygenic score, 1.5% of liability",0.122,-0.0301,1.05,1.5,2.31,2.36,2.38,4.26,9.52,33000
+exceptional locus,0.2,-0.0492,1.72,2.45,3.77,3.86,3.89,6.95,15.55,12000
+"polygenic score, 14% of liability",0.4,-0.0971,3.4,4.84,7.44,7.62,7.68,13.73,30.71,3000
