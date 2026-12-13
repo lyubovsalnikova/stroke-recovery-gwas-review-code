@@ -1,0 +1,26 @@
+item,GISCOME,GISCOME_note,PATJ,PATJ_note,GENISIS,GENISIS_note
+D1,P,consent-related selection bias mentioned; conditioning on stroke not discussed,N,not discussed,N,not discussed
+D2,N,no per-locus incidence effect,N,no per-locus incidence effect,P,genome-wide comparison with stroke risk (PRS and genetic correlation); no per-locus incidence effects
+D3,Y,baseline NIHSS in primary model; models without it also reported,P,discharge NIHSS as covariate; not justified; post-baseline covariate,P,baseline NIHSS justified (Glymour 2005); mediator or collider status not discussed
+D4,N,none,N,none,N,none
+D5,N,not discussed,N,not discussed,N,not discussed
+P1,P,mRS at 60-190 days; ascertainment varies by cohort; Roundtable phase not stated,P,3-month mRS; stringent analysis restricted to 3 months; phase not stated,P,NIHSS within 6 h and at 24 h; phase not stated
+P2,P,dichotomous and ordinal analyses; proportional-odds assumption not reported,P,mRS analyzed as continuous; ordinal analysis as sensitivity,NA,continuous phenotype
+P3,N,baseline-outcome correlation not reported,N,not reported,P,absence of multicollinearity stated; correlation not reported
+P3a,NA,no change score,NA,no change score,N,sigma0; sigma1 and rho not reported
+P3b,N,NIHSS reliability not reported,N,not reported,N,not reported
+P3c,Y,adjusted follow-up stated,Y,adjusted follow-up stated,P,change score with baseline covariate stated; sign convention not explicit
+P4,N,correlation between the three outcome definitions not reported,N,not reported,NA,single phenotype
+P5,N,not addressed,N,not addressed,N,tPA as covariate; no pharmacogenetic stratification
+P6,N,estimand not stated,N,estimand not stated,N,estimand not stated
+S1,Y,n per analysis,Y,n per phase,Y,n per country and ancestry
+S2,Y,European ancestry,Y,European ancestry,Y,multi-ancestry; per-ancestry meta-analysis
+S3,Y,60-190 days; variable,Y,3 months; stringent analysis fixed,Y,6 h and 24 h; fixed
+S4,Y,NIHSS 0-10 days,Y,discharge NIHSS,Y,baseline NIHSS
+S5,NA,no proxy phenotype,NA,no proxy phenotype,NA,no proxy phenotype
+A1,Y,5e-8,Y,5e-8; gene-based threshold,Y,5e-8
+A2,Y,no replication cohort stated,P,two-phase joint analysis presented as replication; internal,P,consistency across cohorts within the study; no external replication
+A3,Y,odds ratios with 95% CI,P,beta with p; interval not in abstract,P,beta with p by cohort
+A4,NA,no MR/TWAS,NA,no MR/TWAS,P,SMR with eQTL; assumptions partly discussed
+A5,NA,no polygenic score,NA,no polygenic score,P,PRS from European risk GWAS in a multi-ancestry sample; transfer not discussed
+A6,N,trans-eQTL claim without measured-space or tissue/phase reporting,NA,no multi-omic claim,N,expression and single-nucleus data without shared-space or phase reporting
